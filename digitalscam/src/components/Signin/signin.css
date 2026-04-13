@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+}
+
+/* Container */
+.signin-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Box */
+.signin-box {
+  background: #1e293b;
+  padding: 30px;
+  width: 320px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+
+.signin-box h2 {
+  color: #ef4444;
+}
+
+/* Inputs */
+.signin-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Button */
+.signin-box button {
+  width: 100%;
+  padding: 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signin-box button:hover {
+  background: #dc2626;
+}
+
+.signin-box p {
+  margin-top: 10px;
+  color: #cbd5f5;
+}
+
+.signin-box a {
+  color: #38bdf8;
+  text-decoration: none;
+}

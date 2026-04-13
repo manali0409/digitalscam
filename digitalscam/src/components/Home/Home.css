@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #020617;
+  color: white;
+}
+
+/* Container */
+.home-container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  position: relative;
+}
+
+.header h1 {
+  font-size: 32px;
+  color: #ef4444;
+}
+
+.header p {
+  color: #94a3b8;
+}
+
+/* ✅ BUTTON GROUP */
+.auth-group {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* SIGN UP */
+.signup-btn {
+  padding: 8px 16px;
+  background: orangered;
+  color: white;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+}
+
+/* LOGIN */
+.login-btn {
+  padding: 8px 16px;
+  background: orangered;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Hover */
+.signup-btn:hover {
+  background: #e2e8f0;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+/* Hero */
+.hero {
+  margin-top: 30px;
+  padding: 30px;
+  background: linear-gradient(135deg, #1e293b, #334155);
+  border-radius: 12px;
+}
+
+.hero p {
+  color: #cbd5f5;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #dc2626;
+}
+
+/* Cards */
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  width: 230px;
+  border-radius: 12px;
+  border: 1px solid #ef4444;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Tips */
+.tips-section {
+  margin-top: 50px;
+}
+
+.tips-section li {
+  margin: 10px 0;
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 50px;
+  color: #64748b;
+}
